@@ -1,0 +1,13 @@
+# MATLAB
+*.asv
+*.m~
+*.autosave
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary folders
+CNN Data/
+Test Data/
+Rough/
